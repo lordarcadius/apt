@@ -18,3 +18,24 @@ Description: Keeps everything you copy, and finds it again
  links and files with their formatting, and finds them again from a popup, the
  bar or its window, also after a typing mistake.
 
+Package: qlyro
+Architecture: amd64
+Version: 0.1.4-1
+Priority: optional
+Section: utils
+Maintainer: Qlyro <qlyro@localhost>
+Installed-Size: 13280
+Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0 (>= 2.53.1), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), librsvg2-common
+Recommends: gnome-shell-extension-appindicator, packagekit, xwayland
+Filename: pool/main/q/qlyro/qlyro_0.1.4-1_amd64.deb
+Size: 2925792
+MD5sum: c631e467e11b5ec041b5bb545cd3605c
+SHA1: 1a4410dd9dae3a79ede1ffe237ea43f364e4b358
+SHA256: 6dc6c6e09c0fd544b9f516a353cb7e48ca396537a7161a572dffc3c9df06ea46
+SHA512: f94882c619b203121f3ca717538140d2b40b5a5e48c1b0c6540f8e459bb82b70be2e16e06fd82ed8b4077b412b59d2a4d0746101f45e28141513599b07b96a9c
+Homepage: https://downloads.vipuljha.com/qlyro/
+Description: Keeps everything you copy, and finds it again
+ A clipboard manager for GNOME on X11 and Wayland. It saves texts, pictures,
+ links and files with their formatting, and finds them again from a popup, the
+ bar or its window, also after a typing mistake.
+
