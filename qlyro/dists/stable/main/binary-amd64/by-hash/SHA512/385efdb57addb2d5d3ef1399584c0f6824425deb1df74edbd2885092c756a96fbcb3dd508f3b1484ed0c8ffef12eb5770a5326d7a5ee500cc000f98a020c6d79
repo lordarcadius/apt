@@ -1,25 +1,5 @@
 Package: qlyro
 Architecture: amd64
-Version: 0.1.3-1
-Priority: optional
-Section: utils
-Maintainer: Qlyro <qlyro@localhost>
-Installed-Size: 15956
-Depends: libc6 (>= 2.34), libgdk-pixbuf-2.0-0 (>= 2.31.1), libglib2.0-0 (>= 2.53.1), libgraphene-1.0-0 (>= 1.5.4), libgtk-4-1 (>= 4.0.0), libpango-1.0-0 (>= 1.14.0), librsvg2-common
-Recommends: gnome-shell-extension-appindicator, packagekit, xwayland
-Filename: pool/main/q/qlyro/qlyro_0.1.3-1_amd64.deb
-Size: 3704404
-MD5sum: bfc34616791579082f3c785db160dd05
-SHA1: 668178e2fccefc462570229513b0d8b90dbbfda7
-SHA256: 22e475b67b3db04ddf85b5fbcda51d6ccdd40b9330cd126c730f8072cef2959a
-SHA512: 78613667e79d20cc405efe99860ecd236f3ac93a61a05d93d2f357096af148f61a0bfebea60dae61f344a20628589598624ff69c418085d8a225c5717d5d62c4
-Description: Keeps everything you copy, and finds it again
- A clipboard manager for GNOME on X11 and Wayland. It saves texts, pictures,
- links and files with their formatting, and finds them again from a popup, the
- bar or its window, also after a typing mistake.
-
-Package: qlyro
-Architecture: amd64
 Version: 0.1.4-1
 Priority: optional
 Section: utils

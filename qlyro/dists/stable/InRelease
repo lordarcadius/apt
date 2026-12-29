@@ -6,26 +6,26 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 29 Dec 2026 11:20:25 +0000
+Date: Tue, 29 Dec 2026 11:35:28 +0000
 Label: Qlyro
 Origin: Qlyro
 Suite: stable
 MD5Sum:
- 8711dbc0ec445d490ffa59aaaaec0422             2096 main/binary-amd64/Packages
- 500ac46255a5203e58fa7ec2d00dfb13              932 main/binary-amd64/Packages.gz
+ fb598cbbccec47e7c07683ae8fe4d5fc             1072 main/binary-amd64/Packages
+ d00ef5a51903eab8e7c2326699d7dd3f              718 main/binary-amd64/Packages.gz
 SHA1:
- 6442ef6ea8d9421bf44f59c6fb8354636a8de063             2096 main/binary-amd64/Packages
- 7094a6f7544911a03a6dacd7fd817f42790a405f              932 main/binary-amd64/Packages.gz
+ d23b1d1793d6e203ca37d8e44e018998abd17cfe             1072 main/binary-amd64/Packages
+ d15d6af8e6e4c05c70b2c699e7daa365256ec0c1              718 main/binary-amd64/Packages.gz
 SHA256:
- cefad50bafa2562f3e87f39966ad74d60451eecd8926f9f1a9779c3c71d75f5f             2096 main/binary-amd64/Packages
- 8f59853cabd1a88537e0f64874d6aa7486cf5be2b4bae79099bf65575d7220e3              932 main/binary-amd64/Packages.gz
+ 398b3ea6f90b5ffe11c5ede1ba073bd03c5ccffb9c7cdc9f29f54ae3a6fb4280             1072 main/binary-amd64/Packages
+ 28b0e6415b2a7252ad5ca892ec363fdeea8e84074670ebcd9f97fff942b95a57              718 main/binary-amd64/Packages.gz
 SHA512:
- eb56c55de4c2d181a94028ee94ddad08203e7b5b34599525325f8003f634c6b718c57ba6f77047e193efe85637e82f529777ebf4f3df93c6b934b6ecbbfc065a             2096 main/binary-amd64/Packages
- 3975c9b0e027748d893b6a3dd13e8f5a2e60b6b826aba54a23e692071a6071bce35c84426325c97a695c97f5cdf04f14a3a4a686c0fdf8caf304a6982a544867              932 main/binary-amd64/Packages.gz
+ 385efdb57addb2d5d3ef1399584c0f6824425deb1df74edbd2885092c756a96fbcb3dd508f3b1484ed0c8ffef12eb5770a5326d7a5ee500cc000f98a020c6d79             1072 main/binary-amd64/Packages
+ 94ecc3fcff3a6cbb013ef2c4452f945385c576d9dbcb1ad09cad14e2d1424e868f191099002249eb4a77738d11ac06209ab00e1f2ddd9f97f2554aa197f99b7c              718 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQSTtaSCnJ4UVo4Ztl5ts4eRngIyAUCazOXeQAKCRB5ts4eRngI
-yD8TAQD23qqcQ46baCbMPG1lNAY8PiPN65xo92DD1hKCMG6LuAEA3/vkft53XzuK
-uLmkRvfCXlBkkDe4IhiizYn97Wi0pgk=
-=+zca
+iHUEARYKAB0WIQQSTtaSCnJ4UVo4Ztl5ts4eRngIyAUCazObAAAKCRB5ts4eRngI
+yMFwAP9Q7oy0RFYqWmb9YFyTWkeH7H/xStUyJRUVMxVGY014SgD/XdtFDTzydfYm
+ZscjkTszGha7SMVU41Bh+0b9Bfe1YAA=
+=d5v4
 -----END PGP SIGNATURE-----
